@@ -8,7 +8,7 @@
 https://your-project-name.vercel.app
 
 ## GitHub Repository
-https://github.com/TaifKapoor/economics-study-tool
+https://github.com/TaifKapoor/economics-study-tool.git
 
 ## Project Overview
 
